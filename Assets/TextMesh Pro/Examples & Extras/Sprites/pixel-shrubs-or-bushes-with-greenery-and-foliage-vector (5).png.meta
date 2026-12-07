@@ -1,0 +1,379 @@
+fileFormatVersion: 2
+guid: 1927c7810ca70b246adc450ae4a8a2bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8450641680311109809
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_0
+  - first:
+      213: 7490758014580083852
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_1
+  - first:
+      213: -4302675767988788130
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_2
+  - first:
+      213: 179373889763372815
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_3
+  - first:
+      213: 563648477326813529
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_4
+  - first:
+      213: 5421102827208226623
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_5
+  - first:
+      213: 2487565981504783237
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_6
+  - first:
+      213: 2649663847450621423
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_7
+  - first:
+      213: 9176554324568770397
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_8
+  - first:
+      213: -4933226148753095643
+    second: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_0
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 292
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8cd07b5d5b64570800000000000000
+      internalID: 8450641680311109809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 292
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cc47df9b484f760800000000000000
+      internalID: 7490758014580083852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 100
+        width: 454
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54e8518f23d944c0800000000000000
+      internalID: -4302675767988788130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 242
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f63553a934d7200800000000000000
+      internalID: 179373889763372815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 233
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9592145cd4b72d700800000000000000
+      internalID: 563648477326813529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_5
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 174
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37bc929c40ab3b40800000000000000
+      internalID: 5421102827208226623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 179
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58340fa941c958220800000000000000
+      internalID: 2487565981504783237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_7
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 117
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe53d711b3f75c420800000000000000
+      internalID: 2649663847450621423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_8
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 126
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d570ff9e98ba95f70800000000000000
+      internalID: 9176554324568770397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_9
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 103
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52447ee74f8a98bb0800000000000000
+      internalID: -4933226148753095643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_0: 8450641680311109809
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_1: 7490758014580083852
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_2: -4302675767988788130
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_3: 179373889763372815
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_4: 563648477326813529
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_5: 5421102827208226623
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_6: 2487565981504783237
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_7: 2649663847450621423
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_8: 9176554324568770397
+      pixel-shrubs-or-bushes-with-greenery-and-foliage-vector (5)_9: -4933226148753095643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
