@@ -1,29 +1,31 @@
 using UnityEngine;
 
-// Put this on the Fire Truck. Draws the hose from the truck to the player's hands.
+// Put this on the Fire Truck. Draws the hose from the truck to the player's back hand.
 public class Hose : MonoBehaviour
 {
     public Transform player;
     public Vector3 truckOffset = new Vector3(1f, -0.5f, 0f); // where the hose comes out of the truck
+    public Vector3 handOffset = new Vector3(-0.7f, 0f, 0f);  // the player's back hand (where he holds the hose)
     public int points = 20;
 
     LineRenderer line;
-    Transform hosePoint;
     SpriteRenderer playerSprite;
 
     void Start()
     {
         line = GetComponent<LineRenderer>();
         line.positionCount = points;
-        hosePoint = player.GetComponent<WaterSprayer>().hosePoint;
         playerSprite = player.GetComponent<SpriteRenderer>();
     }
 
     void LateUpdate()
     {
         Vector3 start = transform.position + truckOffset;
-        // the hose goes into the player's hands, a bit behind the nozzle
-        Vector3 end = Vector3.Lerp(player.position, hosePoint.position, 0.4f);
+
+        // the hand is on the other side when the player faces left
+        Vector3 hand = handOffset;
+        if (playerSprite.flipX) hand.x = -hand.x;
+        Vector3 end = player.position + hand;
 
         // the hose hangs down more when it's longer, but never goes under the ground
         float sag = Vector3.Distance(start, end) * 0.3f;

@@ -26,7 +26,7 @@ public class GameManager : MonoBehaviour
 
     [Header("Level")]
     public int levelNumber = 1;
-    public float timeLimit = 60f;
+    public float timeLimit = 20f;
     public string nextLevel = "Level 2"; // leave empty on the last level
 
     [Header("Sounds")]
@@ -47,8 +47,23 @@ public class GameManager : MonoBehaviour
     GUIStyle smallStyle;
     GUIStyle buttonStyle;
 
+    // runs once every time the game starts, so only level 1 is unlocked at the beginning
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void ResetUnlockedLevels()
+    {
+        levelReached = 1;
+    }
+
     void Awake()
     {
+        // this level isn't unlocked yet, go back to the menu
+        if (levelNumber > levelReached)
+        {
+            SceneManager.LoadScene("Main Menu");
+            enabled = false;
+            return;
+        }
+
         instance = this;
         gameOver = false;
         shopOpen = false;

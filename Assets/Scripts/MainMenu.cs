@@ -36,7 +36,10 @@ public class MainMenu : MonoBehaviour
         GUI.backgroundColor = new Color(1f, 0.35f, 0.3f);
         if (GUI.Button(new Rect(centerX - 225, 740, 450, 80), "Quit", buttonStyle))
         {
-            Application.Quit();
+            Application.Quit(); // only works in the built game
+#if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false; // stops play mode in the editor
+#endif
         }
         GUI.backgroundColor = Color.white;
 
