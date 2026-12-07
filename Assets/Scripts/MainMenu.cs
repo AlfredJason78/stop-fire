@@ -1,38 +1,65 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// Put this on the "Main Menu" object in the Main Menu scene.
+// Put this on the "Main Menu" object in the Main Menu scene. This is also the level select.
 public class MainMenu : MonoBehaviour
 {
+    GUIStyle titleStyle;
+    GUIStyle smallStyle;
+    GUIStyle buttonStyle;
+
     void OnGUI()
     {
-        GUI.skin.label.fontSize = 60;
-        GUI.skin.label.alignment = TextAnchor.MiddleCenter;
-        GUI.skin.button.fontSize = 30;
+        if (titleStyle == null) MakeStyles();
 
-        float x = Screen.width / 2 - 200;
-        float y = Screen.height / 2 - 220;
+        // the GUI is made for a 1920x1080 screen, this scales it to fit any screen
+        float scale = Screen.height / 1080f;
+        GUI.matrix = Matrix4x4.Scale(new Vector3(scale, scale, 1));
+        float centerX = Screen.width / scale / 2;
 
-        GUI.Label(new Rect(Screen.width / 2 - 400, y, 800, 100), "STOP THE FIRE!");
+        GUI.Label(new Rect(centerX - 600, 150, 1200, 120), "STOP THE FIRE!", titleStyle);
 
         for (int i = 1; i <= 3; i++)
         {
+            bool unlocked = i <= GameManager.levelReached;
             string buttonText = "Level " + i;
-            if (i > GameManager.levelReached) buttonText = "Level " + i + " (locked)";
+            if (!unlocked) buttonText = "Level " + i + "  (locked)";
 
-            if (GUI.Button(new Rect(x, y + 50 + i * 80, 400, 65), buttonText) && i <= GameManager.levelReached)
+            GUI.enabled = unlocked; // locked levels can't be clicked
+            if (GUI.Button(new Rect(centerX - 225, 300 + i * 100, 450, 80), buttonText, buttonStyle))
             {
                 SceneManager.LoadScene("Level " + i);
             }
+            GUI.enabled = true;
         }
 
-        if (GUI.Button(new Rect(x, y + 380, 400, 65), "Quit"))
+        GUI.backgroundColor = new Color(1f, 0.35f, 0.3f);
+        if (GUI.Button(new Rect(centerX - 225, 740, 450, 80), "Quit", buttonStyle))
         {
             Application.Quit();
         }
+        GUI.backgroundColor = Color.white;
 
-        GUI.skin.label.fontSize = 24;
-        GUI.Label(new Rect(Screen.width / 2 - 400, y + 460, 800, 50),
-            "Arrows: move/aim    Space: spray    Click SHOP for upgrades");
+        GUI.Label(new Rect(centerX - 600, 860, 1200, 40), "Beat a level to unlock the next one", smallStyle);
+        GUI.Label(new Rect(centerX - 600, 900, 1200, 40),
+            "Arrows: move/aim    Space: spray    P: shop    Esc: back to menu", smallStyle);
+    }
+
+    void MakeStyles()
+    {
+        titleStyle = new GUIStyle(GUI.skin.label);
+        titleStyle.fontSize = 90;
+        titleStyle.fontStyle = FontStyle.Bold;
+        titleStyle.alignment = TextAnchor.MiddleCenter;
+        titleStyle.normal.textColor = new Color(1f, 0.5f, 0.1f);
+
+        smallStyle = new GUIStyle(GUI.skin.label);
+        smallStyle.fontSize = 28;
+        smallStyle.alignment = TextAnchor.MiddleCenter;
+        smallStyle.normal.textColor = new Color(0.1f, 0.1f, 0.2f);
+
+        buttonStyle = new GUIStyle(GUI.skin.button);
+        buttonStyle.fontSize = 36;
+        buttonStyle.fontStyle = FontStyle.Bold;
     }
 }
