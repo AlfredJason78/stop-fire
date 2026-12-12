@@ -215,7 +215,7 @@ public class LevelManager : MonoBehaviour
         SetTop(bannerBox.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -150f), new Vector2(980f, 150f));
         banner = bannerBox.gameObject.AddComponent<CanvasGroup>();
         banner.blocksRaycasts = false;
-        var title = UIKit.Text(bannerBox.transform, "Title", introText, 46f, UIKit.Yellow);
+        var title = UIKit.Text(bannerBox.transform, "Title", introText, 36f, UIKit.Yellow);
         UIKit.Stretch(title.rectTransform, 14f);
         title.rectTransform.offsetMin = new Vector2(14f, 60f);
         var help = UIKit.Text(bannerBox.transform, "Controls", "Arrows / A-D: move     Up-Down / W-S: aim     Space: spray     Esc: pause", 26f, UIKit.TextDim);
