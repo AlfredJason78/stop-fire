@@ -57,31 +57,48 @@ public class MainMenu : MonoBehaviour
     }
 
     // ---------- Home ----------
-
     void BuildHome()
-    {
-        home = UIKit.Rect(canvas.transform, "Home", Vector2.zero, Vector2.zero, Vector2.zero, Vector2.zero).gameObject;
-        UIKit.Stretch((RectTransform)home.transform);
-        var root = home.transform;
+{
+    home = UIKit.Rect(canvas.transform, "Home", Vector2.zero, Vector2.zero, Vector2.zero, Vector2.zero).gameObject;
+    UIKit.Stretch((RectTransform)home.transform);
+    var root = home.transform;
 
-        var titleText = UIKit.Text(root, "Title", "STOP THE FIRE!", 150f, UIKit.Orange);
-        titleText.outlineWidth = 0.2f;
-        titleText.outlineColor = new Color32(60, 10, 0, 255);
-        title = titleText.rectTransform;
-        Center(title, new Vector2(0f, 300f), new Vector2(1600f, 200f));
+    var titleText = UIKit.Text(root, "Title", "STOP THE FIRE!", 150f, UIKit.Orange);
+    titleText.outlineWidth = 0.2f;
+    titleText.outlineColor = new Color32(60, 10, 0, 255);
+    title = titleText.rectTransform;
+    Center(title, new Vector2(0f, 300f), new Vector2(1600f, 200f));
 
-        var subtitle = UIKit.Text(root, "Subtitle", "Put out every fire before the time runs out", 40f, UIKit.Yellow);
-        Center(subtitle.rectTransform, new Vector2(0f, 175f), new Vector2(1400f, 60f));
+    AddButton(root, "PLAY", UIKit.Green, () => { Sfx.Click(); ShowLevelSelect(true); }, new Vector2(0f, 30f), 56f);
+    AddButton(root, "QUIT", UIKit.Red, Quit, new Vector2(0f, -90f), 44f);
 
-        AddButton(root, "PLAY", UIKit.Green, () => { Sfx.Click(); ShowLevelSelect(true); }, new Vector2(0f, 30f), 56f);
-        AddButton(root, "QUIT", UIKit.Red, Quit, new Vector2(0f, -90f), 44f);
+    var infoBox = UIKit.Box(root, "Info Panel", UIKit.Panel, UIKit.Orange);
+    Center(infoBox.rectTransform, new Vector2(0f, -245f), new Vector2(1000f, 140f));
 
-        var hint = UIKit.Text(root, "Hint",
-            "Every attempt starts at $0. Earn money by putting out fires,\nthen pick your upgrades in the SHOP. You can't afford them all!",
-            32f, UIKit.TextDim);
-        hint.fontStyle = FontStyles.Normal;
-        Center(hint.rectTransform, new Vector2(0f, -240f), new Vector2(1400f, 110f));
-    }
+    var subtitle = UIKit.Text(
+        infoBox.transform,
+        "Subtitle",
+        "Put out every fire before the time runs out",
+        28f,
+        UIKit.Orange
+    );
+    subtitle.fontStyle = FontStyles.Bold;
+    subtitle.outlineWidth = 0.12f;
+    subtitle.outlineColor = new Color32(60, 10, 0, 255);
+    Center(subtitle.rectTransform, new Vector2(0f, 30f), new Vector2(930f, 50f));
+
+    var hint = UIKit.Text(
+        infoBox.transform,
+        "Hint",
+        "Each run starts at $0. Put out fires to earn money for upgrades.",
+        20f,
+        UIKit.Orange
+    );
+    hint.fontStyle = FontStyles.Bold;
+    hint.outlineWidth = 0.12f;
+    hint.outlineColor = new Color32(60, 10, 0, 255);
+    Center(hint.rectTransform, new Vector2(0f, -30f), new Vector2(930f, 45f));
+}
 
     // ---------- Level select ----------
 
